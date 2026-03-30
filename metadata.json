@@ -1,0 +1,5 @@
+{
+  "name": "Lecture to Study Material",
+  "description": "Converts raw lecture transcripts into structured study material including summaries, notes, MCQs, and flashcards.",
+  "requestFramePermissions": []
+}
